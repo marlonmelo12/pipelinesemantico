@@ -1,0 +1,10 @@
+{
+  "batch_size": 64,
+  "sentiment_model": "nlptown/bert-base-multilingual-uncased-sentiment",
+  "ner_model": "dslim/bert-base-NER",
+  "emb_model": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+  "elapsed": 2.2733938694000244,
+  "qualidade": 0.2,
+  "custo": 64,
+  "fitness": 0.2935354923623314
+}
